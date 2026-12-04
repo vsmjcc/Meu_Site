@@ -34,6 +34,7 @@
     "@type": "Person",
     "name": "Vantuir Simões da Mota Junior",
     "jobTitle": "Senior Data Engineer",
+    "knowsAbout": ["Data Engineering","Analytics Engineering","Data Warehouse","Dimensional Modeling","Python","SQL","dbt","Dagster","Data Governance","Data Observability","AI Automation"],
     "email": "mailto:vsmjcc@yahoo.com.br",
     "image": "https://0.gravatar.com/avatar/e3f2a1d35ca8733e408f5233edf1702b?size=400",
     "url": "https://vsmjcc.github.io/Meu_Site/",
@@ -66,13 +67,24 @@
     footer{border-top:1px solid var(--line);color:var(--muted);text-align:center;padding:26px 18px;margin-top:38px}
     @media (max-width:980px){.hero{grid-template-columns:1fr}.span-3,.span-4,.span-5,.span-6,.span-7{grid-column:span 12}.flow{grid-template-columns:1fr 1fr}.menu{display:none}.xp{grid-template-columns:1fr}.contact{display:block}.stats{grid-template-columns:1fr 1fr}}
     @media (max-width:620px){.hero{padding-top:48px}h1{letter-spacing:-1.4px}.flow,.stats{grid-template-columns:1fr}.section-head{display:block}.card{padding:18px}.wrap{padding:0 16px}}
+  
+    /* Editorial portfolio system */
+    :root{--bg:#0b1018;--card:#111a26;--card2:#101722;--txt:#edf2f8;--muted:#a6b4c6;--brand:#e4bd70;--brand2:#f5d99d;--line:rgba(164,188,215,.16);--radius:18px;--max:1220px;--shadow:0 12px 36px rgba(0,0,0,.18)}
+    body{background:radial-gradient(ellipse at 85% 0%,#1b3040 0%,transparent 34%),var(--bg);line-height:1.65}
+    header{background:rgba(11,16,24,.94)} .nav{height:76px}.logo{border-radius:11px;font-size:15px}.brand{color:var(--txt)}.menu{gap:22px}.menu a{font-size:13px;font-weight:600}.menu a:last-child{border:1px solid var(--line);padding:7px 12px;border-radius:8px}
+    .hero{padding:84px 22px 68px;grid-template-columns:1.2fr .8fr;gap:52px}.eyebrow{border:0;background:none;padding:0;letter-spacing:1.6px;font-size:11px}.hero h1{font-size:clamp(38px,4.8vw,62px);line-height:1.08;letter-spacing:-2.5px;max-width:760px}.lead{color:#bdc9d8;font-size:17px}.hero-panel{background:linear-gradient(145deg,#182536,#111a26);border-radius:22px;padding:28px}.photo{width:92px;height:92px;border-width:2px}.profile small{display:inline-block;margin-top:5px}.btn{border-radius:9px;padding:12px 18px;box-shadow:none;transition:transform .18s,background .18s}.btn.secondary{background:#172230}.stat{border-radius:12px;padding:13px;min-width:0}.stat strong{font-size:21px}.stat span{font-size:11px}.chip{border-radius:6px;padding:5px 9px}.stats{gap:8px}.profile{margin-bottom:16px}
+    main>section.wrap:not(.hero){padding:56px 22px;border-top:1px solid var(--line)}section[id]{scroll-margin-top:88px}.section-head{margin-bottom:28px}.section-head h2{font-size:clamp(25px,3vw,36px);letter-spacing:-1px}.section-head p{font-size:15px}.section-kicker{display:block;color:var(--brand2);font-size:11px;text-transform:uppercase;letter-spacing:2px;font-weight:700;margin-bottom:8px}.card{padding:24px;box-shadow:none;transition:border-color .2s,transform .2s}.card:hover{border-color:#62718a;transform:translateY(-2px)}.card h3{font-size:19px;line-height:1.35}.card p{font-size:14px}.case-index{font-size:11px;letter-spacing:1.7px;margin-bottom:12px}.case-detail{border-top:1px solid var(--line);margin-top:18px;padding-top:12px;color:var(--muted);font-size:13px}.case-detail summary{cursor:pointer;color:var(--brand2);font-weight:600}.case-detail p{margin-bottom:0}.flow{grid-template-columns:repeat(3,1fr)}.step{position:relative;min-height:130px;background:#111b29;border-radius:12px}.step b{display:block;font-size:16px}.step .step-no{display:block;font-size:11px;letter-spacing:1.5px;color:var(--muted);margin-bottom:6px}.control-strip{margin-top:14px;border:1px solid var(--line);background:#162233;border-radius:12px;padding:17px 20px;color:#c0cddd;font-size:14px}.control-strip strong{color:var(--brand2)}.xp{grid-template-columns:205px 1fr;border-radius:12px;background:#111a26;padding:23px}.xp .date{font-size:13px}.xp h3{font-size:19px}.xp:first-child{border-left:3px solid var(--brand)}.xp p,.xp li{font-size:14px}.contact{background:linear-gradient(125deg,#1c2b3b,#111a26);border-radius:18px}.contact h2{margin:0}.contact .buttons{margin:0}.stack-group h3{font-size:16px}.section-note{font-size:12px;color:var(--muted);margin-top:20px}.skip{position:absolute;left:12px;top:-100px;background:var(--brand);color:#111;padding:10px;z-index:99}.skip:focus{top:8px}a:focus-visible,summary:focus-visible,button:focus-visible{outline:2px solid var(--brand2);outline-offset:5px}.mobile-toggle{display:none;background:none;border:1px solid var(--line);color:var(--txt);border-radius:8px;padding:8px 12px;font:inherit}.career-label{display:block;color:var(--brand2);font-size:12px;font-weight:600;margin-top:8px}
+    @media(max-width:980px){.hero{grid-template-columns:1fr;gap:28px;padding-top:48px}.menu{display:none;position:absolute;top:76px;left:0;right:0;background:#101924;padding:18px 24px;flex-direction:column;align-items:stretch;border-bottom:1px solid var(--line)}.menu.open{display:flex}.mobile-toggle{display:block}.span-4{grid-column:span 6}.xp{grid-template-columns:170px 1fr}.contact .buttons{margin-top:18px}}
+    @media(max-width:620px){.hero{padding:42px 16px}.hero h1{letter-spacing:-1.5px}.hero-panel{padding:18px}.stats{grid-template-columns:repeat(3,1fr)}.stat{padding:8px}.stat strong{font-size:18px}.flow{grid-template-columns:1fr}.span-4{grid-column:span 12}.xp{grid-template-columns:1fr;gap:8px}.contact{padding:22px}main>section.wrap:not(.hero){padding:38px 16px}.photo{width:72px;height:72px}.card{padding:19px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
   </style>
 </head>
 <body>
+  <a class="skip" href="#top">Ir para conteúdo</a>
   <header>
     <div class="wrap nav">
       <a class="brand" href="#top" aria-label="Início"><span class="logo">VJ</span><span>Vantuir Junior</span></a>
-      <nav class="menu" aria-label="Principal">
+      <button class="mobile-toggle" aria-controls="nav-menu" aria-expanded="false">Menu</button><nav id="nav-menu" class="menu" aria-label="Principal">
         <a href="#sobre">Sobre</a><a href="#arquitetura">Arquitetura</a><a href="#cases">Cases</a><a href="#experiencia">Experiência</a><a href="#stack">Stack</a><a href="#contato">Contato</a><a href="cv_completo.html">CV</a>
       </nav>
     </div>
@@ -81,9 +93,9 @@
   <main id="top">
     <section class="hero wrap" id="sobre">
       <div>
-        <span class="eyebrow">Senior Data Engineer • Analytics Engineering • AI Automation</span>
-        <h1>Construindo <span>ecossistemas de dados</span> confiáveis, escaláveis e orientados ao negócio.</h1>
-        <p class="lead">Sou Engenheiro de Dados Sênior com atuação ponta a ponta: integração de fontes operacionais, modelagem dimensional, pipelines ETL/ELT, Data Warehouse, dbt, Dagster, BI, governança, observabilidade e automações com IA aplicadas a dados.</p>
+        <span class="eyebrow">Senior Data Engineer · Carreira técnica / Individual Contributor</span>
+        <h1>Engenharia de dados.<br><span>Da arquitetura ao valor de negócio.</span></h1>
+        <p class="lead">Atuo na construção e evolução de plataformas de dados ponta a ponta, da ingestão à camada analítica. Minha especialização conecta Data Warehouse, modelagem dimensional, Python, SQL, dbt, Dagster, governança e IA aplicada a dados.</p>
         <div class="buttons">
           <a class="btn" href="#cases">Ver cases</a>
           <a class="btn secondary" href="cv_completo.html">Ver currículo</a>
@@ -93,20 +105,20 @@
       <aside class="hero-panel" aria-label="Resumo profissional">
         <div class="profile">
           <img class="photo" alt="Foto de perfil de Vantuir Junior" src="https://0.gravatar.com/avatar/e3f2a1d35ca8733e408f5233edf1702b?size=400" />
-          <div><strong>Vantuir Junior</strong><br><small>Senior Data Engineer | BI | Data Architecture</small></div>
+          <div><strong>Vantuir Junior</strong><br><small>Senior Data Engineer · Reserva INK</small></div>
         </div>
-        <p class="muted">Minha especialidade é transformar dados operacionais em plataformas analíticas governadas, com métricas confiáveis para decisão estratégica.</p>
+        <p class="muted">Cientista da Computação. Foco em profundidade técnica, arquitetura de dados e confiabilidade, na trilha de especialista.</p>
         <div class="stats">
-          <div class="stat"><strong>5+</strong><span>anos com dados</span></div>
-          <div class="stat"><strong>45+</strong><span>ETLs no ecossistema</span></div>
-          <div class="stat"><strong>D-1</strong><span>pipeline analítico</span></div>
+          <div class="stat"><strong>2018</strong><span>início em dados</span></div>
+          <div class="stat"><strong>ETL/ELT</strong><span>engenharia ponta a ponta</span></div>
+          <div class="stat"><strong>IC</strong><span>carreira técnica</span></div>
         </div>
         <div class="chips"><span class="chip gold">Python</span><span class="chip gold">SQL</span><span class="chip gold">dbt</span><span class="chip gold">Dagster</span><span class="chip gold">Metabase</span><span class="chip gold">AI Agents</span></div>
       </aside>
     </section>
 
     <section class="wrap">
-      <div class="section-head"><div><h2>Resumo de atuação</h2><p>Perfil híbrido entre engenharia, analytics e negócio, com experiência em construir a fundação técnica e a camada de consumo para áreas operacionais e executivas.</p></div></div>
+      <div class="section-head"><div><span class="section-kicker">01 / Especialização</span><h2>Áreas de atuação</h2><p>Perfil híbrido entre engenharia, analytics e negócio, com experiência em construir a fundação técnica e a camada de consumo para áreas operacionais e executivas.</p></div></div>
       <div class="grid">
         <article class="card span-4"><h3>Data Platform</h3><p class="muted">Construção de Data Warehouse em PostgreSQL, schemas de produção e staging, roles de acesso, DDL versionado, pipelines e deploy operacional em Heroku.</p></article>
         <article class="card span-4"><h3>Analytics Engineering</h3><p class="muted">Centralização de regras de negócio, modelos analíticos, documentação e versionamento com dbt para reduzir lógica espalhada em dashboards e queries isoladas.</p></article>
@@ -115,62 +127,63 @@
     </section>
 
     <section class="wrap architecture" id="arquitetura">
-      <div class="section-head"><div><h2>Arquitetura de dados</h2><p>Uma visão do tipo de ecossistema que construo: separado por camadas, com governança, observabilidade e consumo analítico.</p></div></div>
+      <div class="section-head"><div><span class="section-kicker">02 / Arquitetura</span><h2>Da fonte ao consumo</h2><p>Uma visão do tipo de ecossistema que construo: separado por camadas, com governança, observabilidade e consumo analítico.</p></div></div>
       <div class="flow">
-        <div class="step"><b>Sources</b><small>OLTP, APIs, Sheets, plataformas externas, integrações e bases operacionais.</small></div>
-        <div class="step"><b>Ingestion</b><small>ETLs Python, SQL, cargas incrementais, upserts e tratamento defensivo.</small></div>
-        <div class="step"><b>Warehouse</b><small>PostgreSQL, modelo dimensional, fatos, dimensões, staging e produção.</small></div>
-        <div class="step"><b>Transformation</b><small>dbt, models, sources, documentação, testes e camada analytics.</small></div>
-        <div class="step"><b>Orchestration</b><small>Dagster, assets, jobs, schedules, logs e rastreabilidade dos pipelines.</small></div>
-        <div class="step"><b>Consumption</b><small>Metabase, dashboards, relatórios, agentes de IA e linguagem natural.</small></div>
-      </div>
+        <div class="step"><span class="step-no">01</span><b>Sources</b><small>OLTP, APIs, Sheets, plataformas externas, integrações e bases operacionais.</small></div>
+        <div class="step"><span class="step-no">02</span><b>Ingestion</b><small>ETLs Python, SQL, cargas incrementais, upserts e tratamento defensivo.</small></div>
+        <div class="step"><span class="step-no">03</span><b>Warehouse</b><small>PostgreSQL, modelo dimensional, fatos, dimensões, staging e produção.</small></div>
+        <div class="step"><span class="step-no">04</span><b>Transformation</b><small>dbt, models, sources, documentação, testes e camada analytics.</small></div>
+        <div class="step"><span class="step-no">05</span><b>Orchestration</b><small>Dagster, assets, jobs, schedules, logs e rastreabilidade dos pipelines.</small></div>
+        <div class="step"><span class="step-no">06</span><b>Consumption</b><small>Metabase, dashboards e relatórios; agentes internos como frente complementar.</small></div>
+      </div><div class="control-strip"><strong>Controles transversais</strong> · Qualidade de dados · Governança e acesso · Orquestração · Logs e observabilidade · Versionamento e documentação</div>
     </section>
 
     <section class="wrap" id="cases">
-      <div class="section-head"><div><h2>Cases em destaque</h2><p>Projetos e frentes que demonstram construção de ecossistemas de dados reais, com impacto técnico e de negócio.</p></div></div>
+      <div class="section-head"><div><span class="section-kicker">03 / Portfólio técnico</span><h2>Cases em destaque</h2><p>Experiências profissionais apresentadas em nível conceitual, sem dados internos, credenciais ou indicadores confidenciais.</p></div></div>
       <div class="grid">
-        <article class="card span-4"><div class="case-index">Case 01</div><h3>Data Warehouse para e-commerce B2B/B2B2C</h3><p class="muted">Modelo dimensional para pedidos, assinaturas, faturas, produtos, lojas, usuários, pagamentos e status, com validação entre OLTP e OLAP.</p><div class="chips"><span class="chip">PostgreSQL</span><span class="chip">Python</span><span class="chip">Modelagem Dimensional</span></div></article>
-        <article class="card span-4"><div class="case-index">Case 02</div><h3>Orquestração com Dagster</h3><p class="muted">Assets, jobs e schedules para organizar a execução diária dos pipelines, integrando ETLs e modelos dbt com maior observabilidade.</p><div class="chips"><span class="chip">Dagster</span><span class="chip">Python</span><span class="chip">Schedules</span></div></article>
-        <article class="card span-4"><div class="case-index">Case 03</div><h3>Analytics Engineering com dbt</h3><p class="muted">Camada analytics versionada para padronizar regras de negócio, reduzir retrabalho e disponibilizar modelos confiáveis para dashboards.</p><div class="chips"><span class="chip">dbt</span><span class="chip">SQL</span><span class="chip">Analytics</span></div></article>
-        <article class="card span-4"><div class="case-index">Case 04</div><h3>BI executivo e operacional</h3><p class="muted">Dashboards no Metabase para acompanhamento de vendas, churn, assinaturas, conversão, performance operacional e indicadores estratégicos.</p><div class="chips"><span class="chip">Metabase</span><span class="chip">BI</span><span class="chip">KPIs</span></div></article>
-        <article class="card span-4"><div class="case-index">Case 05</div><h3>Governança e observabilidade</h3><p class="muted">Logs centralizados, roles de banco, deploy controlado, ADRs, validações e auditorias para aumentar confiabilidade e manutenção do ecossistema.</p><div class="chips"><span class="chip">Data Governance</span><span class="chip">Logs</span><span class="chip">ADRs</span></div></article>
-        <article class="card span-4"><div class="case-index">Case 06</div><h3>Agentes de IA para dados e BI</h3><p class="muted">Automação com LLMs, MCPs, skills e n8n para apoiar consultas em linguagem natural, conversão OLTP → OLAP e criação de análises.</p><div class="chips"><span class="chip">LLMs</span><span class="chip">MCPs</span><span class="chip">n8n</span></div></article>
+        <article class="card span-4"><div class="case-index">Case 01</div><h3>Data Warehouse para e-commerce B2B/B2B2C</h3><p class="muted">Modelo dimensional para pedidos, assinaturas, faturas, produtos, lojas, usuários, pagamentos e status, com validação entre OLTP e OLAP.</p><div class="chips"><span class="chip">PostgreSQL</span><span class="chip">Python</span><span class="chip">Modelagem Dimensional</span></div><details class="case-detail"><summary>Contexto e abordagem</summary><p>Desafio: consolidar fontes operacionais dispersas. Abordagem: modelagem dimensional, cargas incrementais e reconciliação com a origem. Resultado: base analítica organizada para indicadores de negócio.</p></details></article>
+        <article class="card span-4"><div class="case-index">Case 02</div><h3>Orquestração com Dagster</h3><p class="muted">Assets, jobs e schedules para organizar a execução diária dos pipelines, integrando ETLs e modelos dbt com maior observabilidade.</p><div class="chips"><span class="chip">Dagster</span><span class="chip">Python</span><span class="chip">Schedules</span></div><details class="case-detail"><summary>Contexto e abordagem</summary><p>Desafio: coordenar dependências e identificar falhas. Abordagem: assets, jobs, schedules e registros de execução. Resultado: maior rastreabilidade e organização das rotinas.</p></details></article>
+        <article class="card span-4"><div class="case-index">Case 03</div><h3>Analytics Engineering com dbt</h3><p class="muted">Camada analytics versionada para padronizar regras de negócio, reduzir retrabalho e disponibilizar modelos confiáveis para dashboards.</p><div class="chips"><span class="chip">dbt</span><span class="chip">SQL</span><span class="chip">Analytics</span></div><details class="case-detail"><summary>Contexto e abordagem</summary><p>Desafio: evitar regras de negócio dispersas. Abordagem: modelos SQL versionados e documentação no dbt. Resultado: camada analítica reutilizável.</p></details></article>
+        <article class="card span-4"><div class="case-index">Case 04</div><h3>BI executivo e operacional</h3><p class="muted">Dashboards no Metabase para acompanhamento de vendas, churn, assinaturas, conversão, performance operacional e indicadores estratégicos.</p><div class="chips"><span class="chip">Metabase</span><span class="chip">BI</span><span class="chip">KPIs</span></div><details class="case-detail"><summary>Contexto e abordagem</summary><p>Desafio: disponibilizar indicadores consistentes. Abordagem: dashboards apoiados por modelos analíticos e validações. Resultado: suporte a decisões operacionais e estratégicas.</p></details></article>
+        <article class="card span-4"><div class="case-index">Case 05</div><h3>Governança e observabilidade</h3><p class="muted">Logs centralizados, roles de banco, deploy controlado, ADRs, validações e auditorias para aumentar confiabilidade e manutenção do ecossistema.</p><div class="chips"><span class="chip">Data Governance</span><span class="chip">Logs</span><span class="chip">ADRs</span></div><details class="case-detail"><summary>Contexto e abordagem</summary><p>Desafio: manter confiabilidade e controle de mudanças. Abordagem: logs, perfis de acesso, validações e documentação técnica. Resultado: maior capacidade de investigação e manutenção.</p></details></article>
+        <article class="card span-4"><div class="case-index">Case 06</div><h3>Agentes de IA para dados e BI</h3><p class="muted">Automação com LLMs, MCPs, skills e n8n para apoiar consultas em linguagem natural, conversão OLTP → OLAP e criação de análises.</p><div class="chips"><span class="chip">LLMs</span><span class="chip">MCPs</span><span class="chip">n8n</span></div><details class="case-detail"><summary>Contexto e abordagem</summary><p>Desafio: reduzir esforço em consultas e documentação. Abordagem: agentes, ferramentas e automações com IA como apoio às rotinas. Resultado esperado: produtividade com revisão humana e acesso governado.</p></details></article>
       </div>
     </section>
 
     <section class="wrap" id="experiencia">
-      <div class="section-head"><div><h2>Experiência em camadas</h2><p>Minha trajetória mostra evolução progressiva: da análise e BI para engenharia, arquitetura, orquestração, governança e IA aplicada.</p></div></div>
+      <div class="section-head"><div><span class="section-kicker">04 / Trajetória</span><h2>Experiência profissional</h2><p>Minha trajetória mostra evolução progressiva: da análise e BI para engenharia, arquitetura, orquestração, governança e IA aplicada.</p></div></div>
       <div class="timeline">
-        <article class="xp"><div class="date">abr/2026 — atual</div><div><h3>Senior Data Engineer · Reserva INK</h3><p class="muted">Evolução do ecossistema de dados com Data Warehouse, dbt, Dagster, BI, governança, observabilidade e automações com IA.</p><ul><li>Orquestração de pipelines com Dagster e integração com dbt.</li><li>Modelos analíticos, validação OLTP vs OLAP e padronização de regras.</li><li>Agentes e automações para apoiar colaboradores no uso dos dados.</li></ul></div></article>
+        <article class="xp"><div class="date">abr/2026 — atual</div><div><h3>Senior Data Engineer · Reserva INK</h3><span class="career-label">Trilha técnica · Individual Contributor</span><p class="muted">Responsabilidade técnica pela evolução da plataforma de dados, com foco em arquitetura, Analytics Engineering, qualidade, governança e observabilidade.</p><ul><li>Orquestração de pipelines com Dagster e integração com dbt.</li><li>Modelos analíticos, validação OLTP vs OLAP e padronização de regras.</li><li>Agentes e automações para apoiar colaboradores no uso dos dados.</li></ul></div></article>
         <article class="xp"><div class="date">mar/2025 — mar/2026</div><div><h3>Mid-level Data Engineer · Reserva INK</h3><p class="muted">Implantação inicial do ambiente analítico, Data Warehouse em PostgreSQL/Heroku, Metabase e primeiras fontes operacionais.</p><ul><li>Construção do ecossistema de dados do zero.</li><li>ETLs Python, cargas incrementais, tabelas fato/dimensão e logs.</li><li>Introdução da cultura data-driven e confiança nos indicadores.</li></ul></div></article>
         <article class="xp"><div class="date">jul/2023 — mar/2025</div><div><h3>Mid-level Data Engineer · Zerezes</h3><p class="muted">Construção de Data Warehouse, Data Marts, Data Lake em AWS e orquestração de pipelines com Airflow.</p><ul><li>AWS Glue, Redshift, S3, Lambda, Step Functions, CloudWatch e Athena.</li><li>Camadas Bronze, Silver e Gold com PySpark e governança.</li><li>Redução de processos manuais e melhoria da confiabilidade analítica.</li></ul></div></article>
-        <article class="xp"><div class="date">jan/2022 — jul/2023</div><div><h3>Entry-Level Data Engineer · Zerezes</h3><p class="muted">Migração de relatórios manuais para pipelines automatizados, bases analíticas e dashboards.</p></div></article>
+        <article class="xp"><div class="date">jan/2022 — jul/2023</div><div><h3>Entry-Level Data Engineer · Zerezes</h3><p class="muted">Automação de relatórios e integração de dados com Python, R, SQL, MySQL, AWS e Metabase.</p></div></article>
         <article class="xp"><div class="date">jul/2021 — dez/2021</div><div><h3>Data Analyst · Zerezes</h3><p class="muted">Estruturação inicial de BI, integração de fontes como ERP, GA4, Facebook Ads, Klaviyo e Shopify, e dashboards no Data Studio.</p></div></article>
-        <article class="xp"><div class="date">jan/2018 — jul/2021</div><div><h3>Analista de Dados · Skyup</h3><p class="muted">Controle, tratamento e organização de dados operacionais, dashboards e automações para suporte à decisão.</p></div></article>
+        <article class="xp"><div class="date">jan/2018 — jul/2021</div><div><h3>Analista de Dados · Skyup</h3><p class="muted">Organização e análise de dados operacionais, dashboards em Google Data Studio e Google Sheets, e processos ETL em Java.</p></div></article>
       </div>
     </section>
 
     <section class="wrap" id="stack">
-      <div class="section-head"><div><h2>Stack técnica</h2><p>Ferramentas organizadas por contexto de uso, não apenas por lista de tecnologias.</p></div></div>
+      <div class="section-head"><div><span class="section-kicker">05 / Competências</span><h2>Stack técnica</h2><p>Stack principal de atuação e experiência complementar, organizada por domínio técnico.</p></div></div>
       <div class="grid">
         <article class="card span-4 stack-group"><h3>Data Engineering</h3><div class="chips"><span class="chip">Python</span><span class="chip">SQL</span><span class="chip">Pandas</span><span class="chip">PySpark</span><span class="chip">PostgreSQL</span><span class="chip">ETL/ELT</span></div></article>
-        <article class="card span-4 stack-group"><h3>Analytics Engineering</h3><div class="chips"><span class="chip">dbt</span><span class="chip">Data Warehouse</span><span class="chip">Data Marts</span><span class="chip">Modelagem Dimensional</span><span class="chip">OLTP/OLAP</span></div></article>
+        <article class="card span-4 stack-group"><h3>Analytics Engineering</h3><div class="chips"><span class="chip">dbt</span><span class="chip">Data Warehouse</span><span class="chip">Data Marts</span><span class="chip">Modelagem Dimensional</span><span class="chip">OLTP/OLAP</span><span class="chip">Data Modeling</span></div></article>
         <article class="card span-4 stack-group"><h3>Orquestração</h3><div class="chips"><span class="chip">Dagster</span><span class="chip">Airflow</span><span class="chip">Step Functions</span><span class="chip">EventBridge</span><span class="chip">Heroku Scheduler</span></div></article>
         <article class="card span-4 stack-group"><h3>Cloud & Infra</h3><div class="chips"><span class="chip">AWS</span><span class="chip">GCP</span><span class="chip">Heroku</span><span class="chip">Redshift</span><span class="chip">BigQuery</span><span class="chip">S3</span><span class="chip">Cloud Storage</span></div></article>
-        <article class="card span-4 stack-group"><h3>BI & Governance</h3><div class="chips"><span class="chip">Metabase</span><span class="chip">Power BI</span><span class="chip">Looker Studio</span><span class="chip">Data Quality</span><span class="chip">Logs</span><span class="chip">ADRs</span></div></article>
-        <article class="card span-4 stack-group"><h3>AI & Automation</h3><div class="chips"><span class="chip">ChatGPT</span><span class="chip">Claude</span><span class="chip">Gemini</span><span class="chip">n8n</span><span class="chip">MCPs</span><span class="chip">Skills</span><span class="chip">Lovable</span></div></article>
+        <article class="card span-4 stack-group"><h3>BI & Governance</h3><div class="chips"><span class="chip">Metabase</span><span class="chip">Power BI</span><span class="chip">Looker Studio</span><span class="chip">Data Quality</span><span class="chip">Data Governance</span><span class="chip">Data Observability</span><span class="chip">Logs</span><span class="chip">ADRs</span></div></article>
+        <article class="card span-4 stack-group"><h3>AI & Automation</h3><div class="chips"><span class="chip">ChatGPT</span><span class="chip">Claude</span><span class="chip">Gemini</span><span class="chip">n8n</span><span class="chip">MCPs</span><span class="chip">Skills</span><span class="chip">LLMs</span><span class="chip">AI Agents</span></div></article>
       </div>
     </section>
 
+    <section class="wrap" id="formacao"><div class="section-head"><div><span class="section-kicker">06 / Formação</span><h2>Formação acadêmica</h2></div></div><div class="grid"><article class="card span-4"><h3>Ciência da Computação</h3><p class="muted">Bacharelado</p></article><article class="card span-4"><h3>Desenvolvimento Mobile</h3><p class="muted">Pós-graduação</p></article><article class="card span-4"><h3>Matemática</h3><p class="muted">Licenciatura</p></article></div></section>
     <section class="wrap" id="contato">
       <div class="contact">
-        <div><h2>Vamos conversar sobre dados?</h2><p class="muted">Aberto a conexões sobre engenharia de dados, analytics engineering, BI, arquitetura, governança e automações com IA.</p></div>
+        <div><h2>Conexões profissionais</h2><p class="muted">Engenharia de dados, arquitetura, Analytics Engineering e IA aplicada. Conheça também meu currículo e trajetória profissional.</p></div>
         <div class="buttons"><a class="btn" href="mailto:vsmjcc@yahoo.com.br">Enviar e-mail</a><a class="btn secondary" href="https://www.linkedin.com/in/vantuir-junior-836194122" target="_blank" rel="noopener">LinkedIn</a></div>
       </div>
     </section>
   </main>
 
   <footer>© <span id="year"></span> Vantuir Junior. Portfólio profissional de Engenharia de Dados.</footer>
-  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+  <script>document.getElementById("year").textContent = new Date().getFullYear(); const toggle=document.querySelector(".mobile-toggle"),menu=document.querySelector(".menu"); toggle.addEventListener("click",()=>{const open=menu.classList.toggle("open");toggle.setAttribute("aria-expanded",String(open));}); menu.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>{menu.classList.remove("open");toggle.setAttribute("aria-expanded","false");}));</script>
 </body>
 </html>
