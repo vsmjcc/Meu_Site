@@ -19,10 +19,10 @@
 body{background:radial-gradient(ellipse at 85% 0%,#1b3040 0%,transparent 35%),var(--bg)}header{background:#0b1018}.card{background:#111a26}.xp{background:#15202e;border-radius:10px;grid-template-columns:190px 1fr}.date{font-size:13px}.chip{border-radius:6px}.btn{border-radius:8px}.tag{border-radius:6px}.xp h3{font-size:17px}h1{font-size:clamp(28px,4vw,42px)}.hero{grid-template-columns:1fr 240px}.print button{font:inherit;cursor:pointer}.career{color:var(--brand2);font-size:13px;font-weight:600}
 @media(max-width:860px){.hero,.xp{grid-template-columns:1fr}}
 @media print{@page{size:A4;margin:13mm}body{background:white;color:#111;font-size:10pt;line-height:1.4}.wrap{max-width:none;padding:0}main{padding:0}.hero{display:block;margin:0}.hero aside{display:block;padding:0 0 10px;border:0}.avatar{display:none}.card,.xp{background:white;border:0;padding:8px 0;box-shadow:none}.grid{display:block}.xp{display:block;break-inside:avoid;margin:0}.date,.career,h2{color:#222}.muted{color:#333}h1{font-size:22pt}h2{font-size:14pt;margin:8px 0}h3{font-size:11pt}.chip,.tag{color:#222;background:white;border:1px solid #ccc}.chips{gap:4px}.chip{padding:2px 5px}.section{margin-top:4px}a{color:#111}.print{display:none}}
-</style>
+:root{color-scheme:dark;--bg:#0a111e;--card:#101c2c;--txt:#edf4fc;--muted:#aebfd0;--brand:#70e0cf;--brand2:#70e0cf;--line:#2b3b4d;--radius:14px}body{background:#0a111e}header{background:#0a111ef5}.card{background:#101c2c}.xp{background:#142234}.chip{color:var(--txt)}.btn{color:#092524}.btn.secondary{color:var(--txt)}.theme{font:inherit;background:var(--card);color:var(--txt);border:1px solid var(--line);padding:7px 12px;border-radius:8px;cursor:pointer}[data-theme=light]{color-scheme:light;--bg:#f5f7fa;--card:#fff;--txt:#17283b;--muted:#41566b;--brand:#086d66;--brand2:#086d66;--line:#ced9e2}[data-theme=light] body,[data-theme=light] header{background:var(--bg)}[data-theme=light] .xp,[data-theme=light] .card{background:var(--card)}[data-theme=light] .chip,[data-theme=light] .tag{color:var(--txt);background:#e7f1f2;border-color:var(--line)}[data-theme=light] .btn{color:white}[data-theme=light] .btn.secondary{color:var(--txt)}@media print{body,.card,.xp{background:white!important;color:#111!important}.chip,.tag{color:#111!important;background:white!important}.muted,.date,.career,h2{color:#333!important}.theme{display:none!important}a{color:#111!important}}</style>
 </head>
 <body>
-  <header><div class="wrap nav"><a class="brand" href="index.html"><span class="logo">VJ</span><span>Vantuir Junior</span></a><nav class="menu"><a href="index.html">Portfólio</a><a href="mailto:vsmjcc@yahoo.com.br">E-mail</a><a href="https://www.linkedin.com/in/vantuir-junior-836194122" target="_blank" rel="noopener">LinkedIn</a></nav></div></header>
+  <header><div class="wrap nav"><a class="brand" href="index.html"><span class="logo">VJ</span><span>Vantuir Junior</span></a><nav class="menu"><a href="index.html">Portfólio</a><a href="index.html">Portfólio profissional</a></nav><button class="theme" id="theme" type="button">Tema</button></div></header>
   <main class="wrap">
     <section class="hero">
       <div class="card">
@@ -33,8 +33,8 @@ body{background:radial-gradient(ellipse at 85% 0%,#1b3040 0%,transparent 35%),va
         <div class="print"><button class="btn" type="button" onclick="window.print()">Imprimir / salvar PDF</button> <a class="btn secondary" href="index.html">Voltar ao portfólio</a></div>
       </div>
       <aside class="card">
-        <img class="avatar" alt="Foto de perfil" src="https://0.gravatar.com/avatar/e3f2a1d35ca8733e408f5233edf1702b?size=400" />
-        <p><strong>Contato</strong><br><a href="mailto:vsmjcc@yahoo.com.br">vsmjcc@yahoo.com.br</a><br><a href="https://www.linkedin.com/in/vantuir-junior-836194122" target="_blank" rel="noopener">LinkedIn</a></p>
+        
+        <p><strong>Perfil profissional</strong><br><a href="index.html">Portfólio profissional</a></p>
         <p class="muted">Brasil · Remoto</p>
       </aside>
     </section>
@@ -76,5 +76,5 @@ body{background:radial-gradient(ellipse at 85% 0%,#1b3040 0%,transparent 35%),va
   </main>
   <footer>© <span id="year"></span> Vantuir Junior. Currículo profissional.</footer>
   <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
-</body>
+<script>const root=document.documentElement;try{root.dataset.theme=localStorage.getItem('portfolio-theme')||'dark'}catch(e){}document.getElementById('theme').addEventListener('click',()=>{root.dataset.theme=root.dataset.theme==='light'?'dark':'light';try{localStorage.setItem('portfolio-theme',root.dataset.theme)}catch(e){}});</script></body>
 </html>
